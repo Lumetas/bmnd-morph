@@ -1,0 +1,18 @@
+{
+    "name": "bmnd/morph",
+    "autoload": {
+        "psr-4": {
+            "BMND\\Morph\\": "src/"
+        },
+		"files": [
+			"src/helpers.php"
+		]
+    },
+    "authors": [
+        {
+            "name": "lumetas",
+            "email": "lumetas506@gmail.com"
+        }
+    ],
+    "require": {}
+}
